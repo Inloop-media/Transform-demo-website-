@@ -230,6 +230,32 @@ footer#site-footer .tick.band{font-size:20px;font-weight:600;letter-spacing:.14e
 footer#site-footer .tick.band span{gap:44px;padding-right:44px}
 footer#site-footer .tick.band i{width:6px;height:6px}
 footer#site-footer .fine{padding:22px 0 calc(26px + env(safe-area-inset-bottom,0px));font-family:var(--display);font-weight:500;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+
+/* footer premium pass */
+footer#site-footer{background:radial-gradient(70% 60% at 50% 42%,#15142a 0%,#0b0b12 60%,#08080c 100%)!important;position:relative}
+footer#site-footer .ghost{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font-family:var(--display);font-weight:700;font-size:26vw;line-height:1;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.05);white-space:nowrap;pointer-events:none;user-select:none}
+footer#site-footer .meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08);font-family:var(--display);font-weight:500;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.42);position:relative}
+footer#site-footer .mid{position:relative;padding-block:clamp(100px,14vh,160px) clamp(90px,12vh,140px)}
+footer#site-footer .kick{display:none}
+footer#site-footer .flogo{width:30px;height:48px;margin-bottom:40px;opacity:.9}
+footer#site-footer h2{font-size:clamp(60px,7.8vw,124px);font-weight:500;letter-spacing:-.025em}
+footer#site-footer h2 .soft{color:rgba(255,255,255,.42)}
+footer#site-footer .sub{margin:52px 0 64px;width:min(100%,520px);padding:5px 5px 5px 22px;border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.035);box-shadow:0 30px 80px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
+footer#site-footer .sub input{font-size:15px}
+footer#site-footer .sub button{padding:13px 20px;background:#fff;color:#08080c}
+footer#site-footer nav{gap:0;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1)}
+footer#site-footer nav a{padding:18px 26px;border-right:1px solid rgba(255,255,255,.1);font-size:13px;letter-spacing:.16em;opacity:.78}
+footer#site-footer nav a:first-child{border-left:1px solid rgba(255,255,255,.1)}
+footer#site-footer nav a:hover{opacity:1;background:rgba(255,255,255,.04)}
+footer#site-footer .social{display:flex;justify-content:center;gap:28px;margin-top:28px;font-size:13px;color:rgba(255,255,255,.55)}
+footer#site-footer .social a{color:inherit;text-decoration:none;transition:color .2s}
+footer#site-footer .social a:hover{color:#fff}
+footer#site-footer .social .up{color:#9aa3ff}
+footer#site-footer .tick.band{background:#F3F3F1;color:#08080c;font-size:15px;font-weight:600;letter-spacing:.22em;padding:15px 0}
+footer#site-footer .tick.band span{gap:40px;padding-right:40px}
+footer#site-footer .tick.band i{width:5px;height:5px;background:var(--blue)}
+footer#site-footer .fine{color:rgba(255,255,255,.38);font-size:12px}
+@media (max-width:900px){footer#site-footer nav{border:0;flex-direction:column;align-items:stretch}footer#site-footer nav a{border:0;border-bottom:1px solid rgba(255,255,255,.1);padding:14px 0}footer#site-footer nav a:first-child{border-left:0;border-top:1px solid rgba(255,255,255,.1)}footer#site-footer .ghost{font-size:60vw}}
 </style>
 
 <div id="bar" aria-hidden="true"></div>
@@ -524,15 +550,18 @@ footer#site-footer .fine{padding:22px 0 calc(26px + env(safe-area-inset-bottom,0
   </section>
 
   <footer id="site-footer">
+    <div class="ghost" aria-hidden="true">TRANSFORM</div>
+    <div class="wrap"><div class="meta"><span>Transform Performance Energy</span><span>Ahmedabad, India · <time id="ftime">--:--</time> IST</span><span>23.02° N, 72.57° E</span></div></div>
     <div class="wrap mid">
       <span class="kick">Transform Performance Energy</span>
       <img class="flogo" src="data:image/png;base64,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" alt="">
-      <h2 class="rv"><span class="ln"><em>For the work.</em></span><span class="ln"><em>With intention.</em></span></h2>
+      <h2 class="rv"><span class="ln"><em>For the work.</em></span><span class="ln"><em class="soft">With intention.</em></span></h2>
       <form class="sub" onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed'"><input type="email" placeholder="Email for launch updates" autocomplete="email" aria-label="Email"><button type="submit">Subscribe</button></form>
-      <nav aria-label="Footer"><a href="#top">Home</a><a href="#why">Why Transform</a><a href="#formula">Formula</a><a href="#athletes">Athletes</a><a href="#faq">Good to know</a><a href="#buy">Buy Transform</a><a href="https://www.instagram.com/drink_transform/">Instagram</a><a href="https://thetransformperformance.com/contact-us">Contact</a></nav>
+      <nav aria-label="Footer"><a href="#top">Home</a><a href="#why">Why Transform</a><a href="#formula">Formula</a><a href="#athletes">Athletes</a><a href="#faq">Good to know</a><a href="#buy">Buy Transform</a></nav>
+      <div class="social"><a href="https://www.instagram.com/drink_transform/">Instagram</a><a href="https://thetransformperformance.com/contact-us">Contact</a><a href="#top" class="up">Back to top ↑</a></div>
     </div>
     <div class="tick band" aria-hidden="true"><div class="t"><span>Transform<i></i></span><span>Built for athletes<i></i></span><span>Engineered for peak performance<i></i></span><span>Citrus Blue<i></i></span><span>Transform<i></i></span><span>Built for athletes<i></i></span><span>Engineered for peak performance<i></i></span><span>Citrus Blue<i></i></span><span>Transform<i></i></span><span>Built for athletes<i></i></span><span>Engineered for peak performance<i></i></span><span>Citrus Blue<i></i></span></div></div>
-    <div class="wrap"><div class="fine"><span>© 2026 Transform Performance Energy</span><span>Ahmedabad, India</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div></div>
+    <div class="wrap"><div class="fine"><span>© 2026 Transform Performance Energy</span><span>Built for athletes. Engineered for peak performance.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div></div>
   </footer>
 </main>
 
@@ -667,5 +696,6 @@ document.getElementById('anext').addEventListener('click', () => track.scrollBy(
 document.getElementById('aprev').addEventListener('click', () => track.scrollBy({ left: -w(), behavior: 'smooth' }));
 })();
 </script>
+<script>(()=>{const t=document.getElementById('ftime');if(!t)return;const f=()=>{t.textContent=new Intl.DateTimeFormat('en-IN',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Kolkata'}).format(new Date());};f();setInterval(f,30000);})();</script>
 </body>
 </html>
