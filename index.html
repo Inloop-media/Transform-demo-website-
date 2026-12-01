@@ -187,6 +187,34 @@ body{padding:0!important}html,body{overflow-x:clip}
 nav.top.sn{padding-left:var(--col)!important;padding-right:var(--col)!important}
 #athletes .track{padding-left:var(--col);padding-right:var(--col);scroll-padding-inline:var(--col)}
 #versus .side li i:empty{width:8px;height:8px;border-radius:50%;background:#c9c8cf;margin-left:7px}
+
+/* ===== footer: black + tickers ===== */
+footer#site-footer{background:#0a0a0f!important;color:#fff;padding:0!important;margin:0;border:0;overflow:hidden}
+footer#site-footer .grid,footer#site-footer .top,footer#site-footer .cols,footer#site-footer .markwrap{display:none}
+footer#site-footer .tick{white-space:nowrap;overflow:hidden;font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+footer#site-footer .tick .t{display:inline-flex;animation:ftick 40s linear infinite;will-change:transform}
+footer#site-footer .tick span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+footer#site-footer .tick i{width:6px;height:6px;border-radius:50%;background:#4b45ff;display:inline-block}
+footer#site-footer .tick.first{border-bottom:1px solid rgba(255,255,255,.14);padding:16px 0;font-size:15px;color:rgba(255,255,255,.85)}
+footer#site-footer .tick.band{background:#fff;color:#0a0a0f;padding:14px 0;font-size:22px;font-weight:700;letter-spacing:.06em}
+footer#site-footer .tick.band span{gap:36px;padding-right:36px}
+footer#site-footer .tick.band i{background:var(--blue);width:8px;height:8px}
+footer#site-footer .tick.band .t{animation-duration:30s;animation-direction:reverse}
+@keyframes ftick{to{transform:translateX(-50%)}}
+footer#site-footer .mid{text-align:center;padding-block:clamp(80px,11vh,120px) clamp(72px,10vh,100px);display:grid;justify-items:center}
+footer#site-footer .flogo{width:34px;height:54px;object-fit:contain;filter:brightness(0) invert(1);margin:0 0 32px}
+footer#site-footer h2{font-size:clamp(52px,6.6vw,96px);font-weight:500;line-height:.9;letter-spacing:-.02em;color:#fff;margin:0}
+footer#site-footer .sub{display:flex;align-items:center;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 6px 6px 20px;width:min(100%,460px);background:rgba(255,255,255,.05);margin:40px 0 52px}
+footer#site-footer .sub input{flex:1;min-width:0;background:none;border:0;color:#fff;font:inherit;font-size:15px;outline:none}
+footer#site-footer .sub input::placeholder{color:rgba(255,255,255,.45)}
+footer#site-footer .sub button{background:#fff;color:#0a0a0f;border:0;border-radius:999px;padding:12px 18px;font:inherit;font-size:14px;font-weight:500;cursor:pointer}
+footer#site-footer nav{display:flex;justify-content:center;gap:12px 40px;flex-wrap:wrap}
+footer#site-footer nav a{color:#fff;text-decoration:none;font-size:15px;opacity:.9;transition:opacity .2s}
+footer#site-footer nav a:hover{opacity:.6}
+footer#site-footer .fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:rgba(255,255,255,.5);padding:18px 0 calc(22px + env(safe-area-inset-bottom,0px));margin:0;border:0}
+footer#site-footer .fine a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){footer#site-footer .tick .t{animation:none}}
+@media (max-width:600px){footer#site-footer nav{gap:10px 22px}footer#site-footer .tick.band{font-size:18px}}
 </style>
 
 <div id="bar" aria-hidden="true"></div>
@@ -480,21 +508,16 @@ nav.top.sn{padding-left:var(--col)!important;padding-right:var(--col)!important}
     </div></div>
   </section>
 
-  <footer>
-    <div class="wrap"><div class="grid">
-      <div class="l">
-        <small>Performance energy made for athletes who train with intent. Built for athletes. Engineered for peak performance.</small>
-        <div class="sub"><label for="em">Get launch updates and athlete announcements</label><form onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed'"><input id="em" type="email" placeholder="Your email" autocomplete="email"><button type="submit">Subscribe</button></form></div>
-      </div>
-      <div class="cols">
-        <div><h4>Product</h4><ul><li><a href="#buy">Buy Transform</a></li><li><a href="#formula">Formula</a></li><li><a href="#faq">Good to know</a></li></ul></div>
-        <div><h4>Brand</h4><ul><li><a href="#philosophy">Philosophy</a></li><li><a href="#athletes">Athletes</a></li><li><a href="https://thetransformperformance.com/about/">About</a></li></ul></div>
-        <div><h4>Connect</h4><ul><li><a href="https://www.instagram.com/drink_transform/">Instagram</a></li><li><a href="https://thetransformperformance.com/contact-us">Contact</a></li><li><a href="#top">Back to top</a></li></ul></div>
-      </div>
+  <footer id="site-footer">
+    <div class="tick first" aria-hidden="true"><div class="t"><span>Citrus Blue<i></i></span><span>100 mg caffeine<i></i></span><span>100 mg L-Theanine<i></i></span><span>2 g Beta-Alanine<i></i></span><span>3 g L-Citrulline<i></i></span><span>Zero sugar<i></i></span><span>330 ml<i></i></span><span>Made for athletes<i></i></span><span>Citrus Blue<i></i></span><span>100 mg caffeine<i></i></span><span>100 mg L-Theanine<i></i></span><span>2 g Beta-Alanine<i></i></span><span>3 g L-Citrulline<i></i></span><span>Zero sugar<i></i></span><span>330 ml<i></i></span><span>Made for athletes<i></i></span></div></div>
+    <div class="wrap mid">
+      <img class="flogo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAABECAYAAAD6I9c2AAAMj0lEQVR42s1ae5BkZXX//c53+zGP3dnp2z2PZWES3BDdIKTAoAvCBqgAMYTEAMZoUQUarZhUiDGGKmOJIqYilYdiCgzxgSFW0KwiUSGVhcUHKsS4QCSsiMvCrguz8+gexunp7u2+9/zyR/cMvcssy7jUzpyur6rvvd+99/ed9znfZbE4erbc/wZElYDhUKIGIWYBONrXqwDmAVDQLJ3zMsyYMAH6PgfnAIBpKBvS2dATdo2Pj9e6nhgAqPO8ZVPkfuB/DZndRrvC5SB40ATphTctzCEJBLSPCADR4ooVPHVhJm36E3E8tMM9/Hs+j4e6wEcA0g74l0wEgA8CdlM8fD/JMyUlXVxYnHMI6TDH3eejxUWBkLwFYI7y91hq35qYnXi6M8869+kIOEOhUOhl5wYvlY5/hby5HcCGLtEdDS0A8M7/xQVIegbS59NcuHlmfHxvF3DvAigA2LhxY87Lnq+36hlBZBe4NF43/NsW8attVVDStfplS+2QY3Y9JwUQtYH7lID3DA6u3bpr164Dh4IeGBgYyCW5XEcNRVKhixtWb8z/OJ/vKxM4zci1IEnSljkOog7YpFu0HVApwDVG+716vbGpr6/n/lqtNgcAo6OjxSjqL5VmB5+zlh1Qq/3zpieHcsMAeKFQOC5SVICW1N/DyF8kKGQx5CneKvEkUOsIjBhDQRAkLeiqdakLQBqkvS68qVKZ+H6pNHylnB8AvCHwAKXbqLAzQbIkoNAR28tCcbz+l6nkKpFnEzizo8MLqrEg4cTMotT9wfPKE6//RmH4yhCFT6dp6hJmQrC4o6aH5SABRIVCYajZzB1YswbQXIeDy6DxOFvFnj2NheNCYfgMAteROI9ktmMnEQAnCZffP6jkklorn2ll0/eTdnUqbc0Af+/wDS6cycOA5YYNG3KNWusWQZeRbGCpoPJiKiIEAo8D+FdR5eD44eTM5KMAUBocfb3oH6fZ6ZILQEoycvm33Fu/05P0ROvy6w5M+dR7AfuTVLi+Upn4xOF87KIuH1cobDjA6CHSSpKWrQ4kF9wYJJ+h+H8y3DA9PXEXABSLIx8k9CEJICmXf1tKLsk2s7moGlVrqGVYyPxTFEV/kCata6crx380vIgPDXP1+mxvX99zBC/uGAiX64s7YgfAXhrHCL6lJ997SW9v35Pl8sStuVzvgwQuMLN+QLsBfSEN2b4k1zrb+sLXzHCyp/65kPLmgew8X0zMKQBOT09+ypXeS9KWaYwLQSmz4MokpZJgZqcZ7d44Hvr0zMzUdhfPd/c6HAPlcrkutc6xyO4EsFbgxxytzwGgJNpLeClbLbxL0izJqCsQHGmgK8nx7ugpySV5sPD2Yjy8Q+Ic3S8QsRuAm1CVNENiHaTrgmUfTCM80cymPw0vIbzagQO1Sm9f/9OQXgkwA6gGoCExBZQAaAFokpgHUAPYApBvq/FBQSTpshFISkmOGnGFUn4pm5+8qVoF48bgU0m+9SQMFTj+TdSzEALJfVyGeBXH8ZoQQm/nZUzT3EELNms4SUliqxVyeQBJhDcT/rsA1xvD8Z0A4l2S8E7gSM119uTM5INxPHwugX8BGAHalnrz6nyrlWnm+v5wOUZ0VAFlYGBgMJPJXQXh7WTY1Ma8mGMnJCO5/8+5lcnN3ywM/7GIGyH8gGa/5vKPQVpvFn4/WsY70wXdLBaH/1TC6wjkIUUAXVAEcoBUAsccxBZMzwjaS9rjwTHZaDU+Ozs7+/E4Hn4XwRsA9AFaAC0Rta2AF40ZuO8Q0/Ml+xDBy0Ce4GnymWiZjDIAqYRHjbyx42wPSuqB7rrl+bNuQITcfLEwckOIdEurhfuM/p+kjUlqAsh2BScBQLlcnisVhp92qmLyd0zPTG2zZQJ2ACyXN3xH7vd1/GxrweqPNEj2WeCHPeXDJp3oSs6S/L9Jyy6AvBwwQCnNXlOMhx4VdS3B4PRWcd3wxcsF3Mm0drQIu7mzgNDhzEsZcvcEwHoGft2Q/bN8q/EGue8gSQrp94EMkP4E0j0AXcIMgFcHy95nGfsaf04bIrAlFOMfPUzapo7V24uo0VKSgpmZe/qPQnQTkT4AYCfNL2o0MrlsNrmIYs6oZgqOmjANeu/PC7iTNw+/NhgfPEJsXpDMUu9qp5Xw97Fp9yBKbpouT72uODj8JgZ+caFQkVQH1BD00aOp2yyuD5aTfBIk9Up4QsI+CXs742kBswSGu0qkF5RPklIDN5PpN+m4rdaoTfT2978WwoUQroH7NrWFVCLtjcTLQpuywM5D+ww2NjZm1Wr9LIJ3tl3YkjVfZyEqu5JTK5XKM3E88l5Cl/aV8+cuTJorNN5sxK12lEg70WpnsxN2u0dzz549jXJ5crugKzrh25coatnOhy0mo1s6WakDSMLgz3IYeC6/B3sadFUA6GgBq0vUSyU/BBCVy5N3uvCXJMNhqvAFlRm8HDBSTZJnzlr0lvlM5tUjhZFX0fAKAHqZVOKIBqo4jvuB8IDRfkVSekjfw0may7/d399zYbVa3UxkvmBmQ5J3mjDMkDzqZslLlUKo1+uNnp7+BslLluhhqO2Gtcc9vT1JLGuGh+C6S4ADrAKYAXFHhGNDDsBCw+/2Hk4RHDpMBcOJiYlaHA9fLOEiS/U2kdPTz03c1d8/Gler76zYMQIsAJyqTe0n+dfkkapvJhQSWRiVYetQPHReTzVpbMR1mWMFeBG0WeYbhxjmEsUrXFBET8eNzLlw6RSmqruAA8casCYn1/44TbW9U4G8IL/uJD+JmW3xCF8FQJG/WiqMXlAaLJ15rAFngJ3NQP/84SY93G6s7Aa0Q2DepScJbmbAfzGKvhvh2JJ3oO9y9xrJ3kP8ss/EcTZN+GhOuiwy8xTpQOo6xckUUL8dY8ApgDA1M/UAgCfaWnHQ1oGVy+VqCLgsiXTT+Mz43lQ40YL9rRzXS5g+1oCfD8XAAy/S4SfFoRN6i6M0vBtUP6ms0b6yEoAdABjCnZ3265JNcwHl+aC1NPt1uW6jh3dKwkoAbifIaj11WO62k58TLWtnAGiJrCig1ikNV4Yk7Yfw7KHnTwcCUj1rxl8C7TajZQDbIXkEwMIK4Y3q9Xqjp7e3Hiz8lrs3SUaCnq7ks18G/ScAH0O7BXtPuXzOJ3p7n8wCdnmEFSQzTElQd49gdGamPlkcfiOcp6Se3EKGcqGw/SSAs2Z26UoBbutxSxOytEUytwC4BPgkNGAhXGPIXAMA7hlBqMp91lYUcMhMASx3n99ZKuXZ1Pak2bo0dT8vSf1tgJ6hcQ3JDSsF2NuVyPjjoB7h4nYhlCRJyCE3U5mdukNq7QjEiaRtkPRDpf6OFdXhdtmM6S7nRjPzWqPWXygMX03q3QKHJH34F8oTH9kBtGwFsS60L7+i5zdQeHK5XLe+zIXBeCOBDXD/cyC5/anCyMbBwdETVpzDkmog/eAaT51vBJhhsH+G2O45Mi2vJGABQLPJR/I5NUj2AfCdpVI+atm21NONkYWkaelbCWwGNG/k+hXn8OBg9mf1WnMRR5qmlkkz1f1z+8sAMNLf/6kkX7hVapznwJaV5jD37dvXKhaGvgfwXBIyC940ForRyBmgn56YjoM31ws8NxjX2AozuL1dAPskScChTVNTDSk9nwF3k3a9ZJsIvYrUViE5Z6UBLxjeomOrAgR8ru1BvOHm7xexm8Dm6enp74ZVwGH19q+JAV0laG8ln/1yCPYjOXeTdmoE+wtBLdJe2dPTM79KOIyaFnNhqtlsRtOVic+4mqe54wMAT2pvpvB9qwKwu+pob8wYAMzOHldbt25kTIrGpiv7P+LiKa706xR6VzwydwJGVCwM31uMhx4FEMVr49cU46GnSsURleKhL27Z0v7AKY5HPrvSfnihpmuBmIFwHICEUXQqiRME3AvYGx57bOivijGKZrwqwiohCS2y3QmSlIH4veny/t8oFoauhXAlyF9MU799NQD2DqvvJTDW0ZMEwFoARuinTpuV7MJKZXzbagAsAAiBc+5KAcCpVmThlGJh6B4H1hEqGbR2cLB01qpRiS5uG2CPp+7bCJ6M9k7TWgvcGilg1XC42dQPskFVbIHZY2kzTfkP+Xx0/3g268X55iZP098U2bNqWDs2NpYvxqU7AKBYGL46Lgx/Z8n+wGoBXKvVIqDNQbkqDDYcx0N/BPAJd9WDR43p2WcfWTWAp6ammvHg0H904nOTxEZj+KQAGAVZmhYLQ7tWk9E1s/nwpU78W+PuD9HwdxAvghAArQcxtKq8RJIkUSeK1GC8e3p64nYAty9cHx0d7f1/4BVjE47QyiYAAAAASUVORK5CYII=" alt="">
+      <h2 class="rv"><span class="ln"><em>For the work.</em></span><span class="ln"><em>With intention.</em></span></h2>
+      <form class="sub" onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed'"><input type="email" placeholder="Email for launch updates" autocomplete="email" aria-label="Email"><button type="submit">Subscribe</button></form>
+      <nav aria-label="Footer"><a href="#why">Why Transform</a><a href="#formula">Formula</a><a href="#athletes">Athletes</a><a href="#faq">Good to know</a><a href="#buy">Buy Transform</a><a href="https://www.instagram.com/drink_transform/">Instagram</a><a href="https://thetransformperformance.com/contact-us">Contact</a></nav>
     </div>
-    <div class="markwrap"><div class="mark" aria-hidden="true"><span style="--i:0">T</span><span style="--i:1">R</span><span style="--i:2">A</span><span style="--i:3">N</span><span style="--i:4">S</span><span style="--i:5">F</span><span style="--i:6">O</span><span style="--i:7">R</span><span style="--i:8">M</span></div></div>
-    <div class="fine"><span>© 2026 Transform Performance Energy</span><span>Ahmedabad, India</span><span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span></div>
-    </div>
+    <div class="tick band" aria-hidden="true"><div class="t"><span>Transform<i></i></span><span>Built for athletes<i></i></span><span>Engineered for peak performance<i></i></span><span>Citrus Blue<i></i></span><span>Transform<i></i></span><span>Built for athletes<i></i></span><span>Engineered for peak performance<i></i></span><span>Citrus Blue<i></i></span><span>Transform<i></i></span><span>Built for athletes<i></i></span><span>Engineered for peak performance<i></i></span><span>Citrus Blue<i></i></span></div></div>
+    <div class="wrap"><div class="fine"><span>© 2026 Transform Performance Energy</span><span>Ahmedabad, India</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div></div>
   </footer>
 </main>
 
@@ -610,7 +633,7 @@ document.getElementById('packform').addEventListener('submit', e => { e.preventD
 <script>
 (() => {
 const nav = document.querySelector('nav.top.sn');
-const lightSecs = () => [...document.querySelectorAll('#hero, #session, #anyhour, #product, #philosophy')];
+const lightSecs = () => [...document.querySelectorAll('#hero, #session, #anyhour, #product, #philosophy, #site-footer')];
 function tone() { const y = scrollY + 40; let light = false; lightSecs().forEach(s => { if (y >= s.offsetTop && y < s.offsetTop + s.offsetHeight) light = true; }); nav.classList.toggle('light', light); }
 addEventListener('scroll', tone, { passive: true }); addEventListener('resize', tone); tone();
 })();
