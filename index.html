@@ -216,12 +216,6 @@ body.menu-open nav.top.sn{color:#fff}body.menu-open nav.top.sn .brand img{filter
         <div class="price"><span>Price per pack</span><b>To be confirmed</b><small>Final prices and checkout will be added when delivery and payment are ready.</small></div>
         <label class="subs"><span class="t"><b>Subscribe and save</b><i>Delivered every 4 weeks. Pause or cancel any time before checkout.</i></span><input type="checkbox" name="subscribe" role="switch"><span class="sw"></span></label>
         <button type="submit" class="btn lg">Buy now</button>
-        <div class="pin">
-          <label for="pin">Check delivery in Ahmedabad</label>
-          <div class="pinrow"><input id="pin" inputmode="numeric" maxlength="6" placeholder="PIN code" autocomplete="postal-code"><button type="button" id="pincheck">Check</button></div>
-          <p class="pinmsg" id="pinmsg">Enter your PIN code to see availability and the estimated delivery time.</p>
-        </div>
-        <ul class="trust"><li>Delivery across Ahmedabad</li><li>Secure checkout</li><li>Full nutrition on the label</li></ul>
       </form>
     </div></div>
   </section>
@@ -558,7 +552,7 @@ requestAnimationFrame(() => requestAnimationFrame(() => { document.body.classLis
 
 /* order panel (front-end only) */
 document.getElementById('packform').addEventListener('submit', e => { e.preventDefault(); const b = e.target.querySelector('button[type=submit]'); b.textContent = 'Checkout opens here'; setTimeout(() => b.textContent = 'Buy Transform', 1800); });
-document.getElementById('pincheck').addEventListener('click', () => {
+(document.getElementById('pincheck')||{addEventListener(){}}).addEventListener('click', () => {
   const v = document.getElementById('pin').value.trim(), m = document.getElementById('pinmsg');
   if (!/^\d{6}$/.test(v)) { m.textContent = 'Enter a 6-digit PIN code.'; return; }
   m.textContent = /^38\d{4}$/.test(v) ? `Delivery is available to ${v}. Estimated delivery time is shown at checkout.` : `We don't deliver to ${v} yet. Ahmedabad PIN codes start with 38.`;
